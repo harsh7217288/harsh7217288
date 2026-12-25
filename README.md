@@ -10,7 +10,7 @@
 
 - 🎓 B.Tech in Production and Industrial Engineering at MNNIT Allahabad (2025–2029)
 - 🧠 I build AI-powered apps end to end, from retrieval and models to APIs and interfaces
-- 🤖 Member of the AWS Club and the Self-Driving Car Club, with an interest in ROS and self-driving systems
+- 🤖 Member of the AWS Club and the Self-Driving Car Club.
 
 ## 🚀 Featured projects
 
