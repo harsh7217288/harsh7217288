@@ -44,4 +44,10 @@
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/harshchoudhary25) · [Email](mailto:harsh.20257019@mnnit.ac.in)
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshchoudhary25"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:harsh.20257019@mnnit.ac.in"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
