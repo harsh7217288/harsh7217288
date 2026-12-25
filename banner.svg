@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Harsh Choudhary computer vision profile banner">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="900" height="200" rx="14" />
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b10" />
+      <stop offset="55%" stop-color="#0b131c" />
+      <stop offset="100%" stop-color="#06090e" />
+    </linearGradient>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="65%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#020407" stop-opacity="0.72" />
+    </radialGradient>
+
+    <pattern id="cv-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00ff88" stroke-opacity="0.07" stroke-width="1" />
+      <circle cx="0" cy="0" r="0.8" fill="#00ff88" fill-opacity="0.16" />
+    </pattern>
+
+    <linearGradient id="scan-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0" />
+      <stop offset="45%" stop-color="#00ff88" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#7dffbf" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#00ff88" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="green-glow" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    
+    <rect x="0" y="0" width="900" height="200" fill="url(#bg-grad)" />
+    <rect x="0" y="0" width="900" height="200" fill="url(#cv-grid)" />
+
+    
+    <g stroke="#00ff88" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+      <path d="M 18 32 L 18 18 L 32 18" />
+      <path d="M 868 18 L 882 18 L 882 32" />
+      <path d="M 18 168 L 18 182 L 32 182" />
+      <path d="M 868 182 L 882 182 L 882 168" />
+    </g>
+
+    
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#00ff88" fill-opacity="0.55" letter-spacing="1.2">
+      <text x="38" y="34">CAM_01 // DETECTOR_ACTIVE</text>
+      <text x="862" y="34" text-anchor="end">IOU 0.94 · 60 FPS</text>
+      <text x="38" y="176">ENV: PROD_VISION</text>
+      <text x="862" y="176" text-anchor="end">NMS: OK</text>
+    </g>
+
+    
+    <g>
+      <rect x="-110" y="0" width="110" height="200" fill="url(#scan-beam)">
+        <animateTransform attributeName="transform" type="translate" from="-40 0" to="1010 0" dur="7.5s" repeatCount="indefinite" />
+      </rect>
+      <line x1="0" y1="10" x2="0" y2="190" stroke="#5affb0" stroke-opacity="0.65" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="7.5s" repeatCount="indefinite" />
+      </line>
+    </g>
+
+    
+    <g filter="url(#green-glow)">
+      <rect x="202" y="54" width="496" height="76" rx="3" fill="#00ff88" fill-opacity="0.05" stroke="#00ff88" stroke-width="2" />
+      
+      <path d="M 202 68 L 202 54 L 216 54 M 684 54 L 698 54 L 698 68 M 202 116 L 202 130 L 216 130 M 684 130 L 698 130 L 698 116" fill="none" stroke="#8affc8" stroke-width="3" />
+    </g>
+
+    
+    <g transform="translate(202, 30)">
+      <rect x="0" y="0" width="154" height="24" rx="2" fill="#00ff88" />
+      <text x="9" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#05110b">
+        ai_engineer 0.99
+      </text>
+    </g>
+
+    
+    <text x="450" y="108" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="0.5" fill="#f2fff9">
+      Harsh Choudhary
+    </text>
+
+    
+    <text x="450" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" letter-spacing="2.2" fill="#78e8b4">
+      LLMs · RAG · Agents
+    </text>
+
+    
+    <rect x="0" y="0" width="900" height="200" fill="url(#vignette)" pointer-events="none" />
+    <rect x="0.75" y="0.75" width="898.5" height="198.5" rx="13.5" fill="none" stroke="#00ff88" stroke-opacity="0.22" stroke-width="1.5" />
+  </g>
+</svg>
