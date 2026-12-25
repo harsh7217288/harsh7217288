@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Harsh Choudhary, AI Engineer and Full-Stack Builder" />
+<img src="./banner-blue.svg" width="100%" alt="Harsh Choudhary, AI Engineer and Full-Stack Builder" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=LLM+Engineering+%C2%B7+RAG+%C2%B7+Agentic+AI;Full-stack+apps+with+React+and+FastAPI;Learning+by+building" alt="LLM Engineering, RAG, Agentic AI and full-stack development" />
 
